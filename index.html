@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Paulo César Menezes de Castro - Advocacia. Atuação em Direito Penal, Execução Penal, Trânsito e Direito Tributário.">
+  <title>Paulo César Menezes de Castro | Advocacia</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f3ee;
+      color: #172536;
+      line-height: 1.6;
+    }
+
+    :root {
+      --azul: #101c2b;
+      --dourado: #b69a68;
+      --claro: #f5f3ee;
+      --branco: #ffffff;
+    }
+
+    header {
+      background: var(--azul);
+      color: white;
+      padding: 22px 7%;
+      border-bottom: 2px solid var(--dourado);
+    }
+
+    .logo {
+      color: var(--dourado);
+      font-size: 19px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .sublogo {
+      font-size: 11px;
+      letter-spacing: 4px;
+      color: white;
+    }
+
+    nav {
+      margin-top: 18px;
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 13px;
+    }
+
+    nav a:hover {
+      color: var(--dourado);
+    }
+
+    .hero {
+      background: var(--azul);
+      color: white;
+      padding: 90px 8%;
+      text-align: center;
+    }
+
+    .hero .destaque {
+      color: var(--dourado);
+      letter-spacing: 3px;
+      font-size: 12px;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 {
+      font-family: Georgia, serif;
+      font-size: clamp(32px, 6vw, 52px);
+      line-height: 1.2;
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .hero p {
+      color: #d5dbe2;
+      max-width: 650px;
+      margin: 25px auto 32px;
+    }
+
+    .botao {
+      display: inline-block;
+      background: var(--dourado);
+      color: var(--azul);
+      padding: 14px 27px;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 3px;
+      transition: 0.3s;
+    }
+
+    .botao:hover {
+      background: white;
+    }
+
+    section {
+      padding: 75px 8%;
+    }
+
+    .titulo {
+      font-family: Georgia, serif;
+      font-size: 34px;
+      margin-bottom: 18px;
+      color: var(--azul);
+    }
+
+    .linha {
+      width: 65px;
+      height: 3px;
+      background: var(--dourado);
+      margin-bottom: 28px;
+    }
+
+    .sobre {
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .sobre p {
+      margin-bottom: 15px;
+      color: #505b67;
+    }
+
+    .areas {
+      background: #eae8e1;
+    }
+
+    .grade {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      background: white;
+      padding: 28px;
+      border-bottom: 3px solid var(--dourado);
+      border-radius: 3px;
+    }
+
+    .card h3 {
+      color: var(--azul);
+      margin-bottom: 12px;
+      font-family: Georgia, serif;
+      font-size: 21px;
+    }
+
+    .card p {
+      color: #606a74;
+      font-size: 14px;
+    }
+
+    .contato {
+      background: var(--azul);
+      color: white;
+      text-align: center;
+    }
+
+    .contato .titulo {
+      color: white;
+    }
+
+    .contato p {
+      color: #d5dbe2;
+      margin-bottom: 25px;
+    }
+
+    footer {
+      background: #09121e;
+      color: #c4cbd2;
+      text-align: center;
+      padding: 25px 8%;
+      font-size: 12px;
+    }
+
+    footer p {
+      margin: 5px;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        padding: 20px;
+      }
+
+      nav {
+        gap: 15px;
+      }
+
+      .hero {
+        padding: 65px 22px;
+      }
+
+      section {
+        padding: 55px 22px;
+      }
+
+      .titulo {
+        font-size: 29px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">ADVOGADO PAULO CASTRO</div>
+    <div class="sublogo"></div>
+
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#sobre">O advogado</a>
+      <a href="#atuacao">Atuação</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <div class="hero" id="inicio">
+      <div class="destaque">ADVOCACIA • FLORIANÓPOLIS/SC</div>
+
+      <h1>
+        Estratégia jurídica,
+        técnica e compromisso
+        com seus direitos.
+      </h1>
+
+      <p>
+        Atuação jurídica com análise criteriosa,
+        responsabilidade e dedicação à defesa
+        dos interesses de cada cliente.
+      </p>
+
+      <a href="#contato" class="botao">
+        Entre em contato
+      </a>
+    </div>
+
+    <section id="sobre">
+      <div class="sobre">
+        <h2 class="titulo">O advogado</h2>
+        <div class="linha"></div>
+
+        <p>
+          Paulo César Menezes de Castro,
+          advogado inscrito na OAB/SC 54.822.
+        </p>
+
+        <p>
+          Sua formação jurídica e experiência
+          profissional reúnem conhecimentos
+          nas áreas do Direito Penal, Processo Penal,
+          Perícia Criminal e Ciências Forenses.
+        </p>
+
+        <p>
+          Atua também como perito judicial
+          grafotécnico e documentoscópico,
+          agregando conhecimento técnico
+          à análise de questões jurídicas.
+        </p>
+      </div>
+    </section>
+
+    <section class="areas" id="atuacao">
+      <h2 class="titulo">Áreas de atuação</h2>
+      <div class="linha"></div>
+
+      <div class="grade">
+
+        <div class="card">
+          <h3>Direito Penal</h3>
+          <p>
+            Atuação em questões de natureza
+            criminal e acompanhamento de
+            procedimentos e processos penais.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Execução Penal</h3>
+          <p>
+            Atuação em demandas relacionadas
+            ao cumprimento de pena e aos
+            direitos da pessoa privada de liberdade.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Direito de Trânsito</h3>
+          <p>
+            Análise e atuação em questões
+            administrativas e jurídicas
+            relacionadas ao trânsito.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Direito Tributário</h3>
+          <p>
+            Atuação em questões jurídicas
+            tributárias e análise de
+            demandas fiscais.
+          </p>
+        </div>
+        
+<div class="card">
+  <h3>Direito de Família</h3>
+  <p>
+    Divórcio, dissolução de união estável, partilha de bens
+    e acordos familiares. Orientação jurídica cuidadosa
+    para conduzir questões familiares com clareza e
+    segurança jurídica.
+  </p>
+</div>
+
+<div class="card">
+  <h3>Direito Imobiliário e Sucessório</h3>
+  <p>
+    Inventários, partilha de bens, regularização de imóveis
+    e usucapião. Atuação jurídica para organizar, regularizar
+    e proteger direitos relacionados ao patrimônio.
+  </p>
+</div>
+        
+      </div>
+    </section>
+
+    <section class="contato" id="contato">
+      <h2 class="titulo">Entre em contato</h2>
+
+      <p>
+        Para informações e atendimento jurídico,
+        entre em contato.
+      </p>
+
+      <p>
+        Paulo César Menezes de Castro
+        <br>
+        OAB/SC 54.822
+        <br>
+        Florianópolis – Santa Catarina
+      </p>
+
+      <a
+  href="https://wa.me/5548991254044?text=Ol%C3%A1%2C%20gostaria%20de%20obter%20informa%C3%A7%C3%B5es%20sobre%20atendimento%20jur%C3%ADdico."
+  class="botao"
+  target="_blank"
+  rel="noopener noreferrer">
+  Solicitar atendimento pelo WhatsApp
+      </a>
+      
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Paulo César Menezes de Castro | OAB/SC 54.822</p>
+    <p>Advocacia</p>
+    <p>© 2026 - Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
