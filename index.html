@@ -195,6 +195,64 @@
       margin: 5px;
     }
 
+    
+.hero {
+  text-align: left;
+}
+
+.hero-conteudo {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 55px;
+}
+
+.hero-texto {
+  text-align: left;
+}
+
+.hero-texto h1 {
+  margin: 0;
+}
+
+.hero-texto p {
+  margin: 25px 0 32px;
+}
+
+.hero-foto {
+  width: 100%;
+  max-width: 390px;
+  justify-self: center;
+  border: 3px solid var(--dourado);
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+}
+
+.hero-foto img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 700px) {
+  .hero-conteudo {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    text-align: center;
+  }
+
+  .hero-texto {
+    text-align: center;
+  }
+
+  .hero-foto {
+    max-width: 300px;
+  }
+}
+    
     @media (max-width: 600px) {
       header {
         padding: 20px;
@@ -235,8 +293,16 @@
 
   <main>
 
-    <div class="hero" id="inicio">
-      <div class="destaque">ADVOCACIA • FLORIANÓPOLIS/SC</div>
+    
+<div class="hero" id="inicio">
+
+  <div class="hero-conteudo">
+
+    <div class="hero-texto">
+
+      <div class="destaque">
+        ADVOCACIA • FLORIANÓPOLIS/SC
+      </div>
 
       <h1>
         Estratégia jurídica,
@@ -253,7 +319,20 @@
       <a href="#contato" class="botao">
         Entre em contato
       </a>
+
     </div>
+
+    <div class="hero-foto">
+      <img
+        src="paulo-castro.png"
+        alt="Paulo César Menezes de Castro, advogado"
+      >
+    </div>
+
+  </div>
+
+</div>
+
 
     <section id="sobre">
       <div class="sobre">
